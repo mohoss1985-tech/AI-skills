@@ -10,35 +10,35 @@
 
 🇬🇧 [English version](README.md)
 
-Je travaille dans les réseaux de paiement par carte. Le métier se situe entre les **émetteurs**, les **acquéreurs** et le réseau : **autorisation**, **mise en opposition et déclaration de fraude** d'un PAN, **impayés**, interchange, compensation et règlement, et les API qui les relient.
+L'auteur travaille dans les réseaux de paiement par carte. Le métier se situe entre les **émetteurs**, les **acquéreurs** et le réseau : **autorisation**, **mise en opposition et déclaration de fraude** d'un PAN, **impayés**, interchange, compensation et règlement, et les API qui les relient.
 
 Le travail suit toujours la même boucle : atelier, spécification, test d'API, planification, recette, analyse d'impact de la prochaine règle. Et il est fait trois fois : on le **fait** dans un outil, on le **documente**, puis on l'**automatise**.
 
-Ce dépôt le fait une seule fois. Chaque compétence contient la méthode ; l'application la transforme en formulaire guidé : quelques questions courtes, vos documents, et Claude produit le livrable et les fichiers importables (CSV Jira, Xray, SQL, `.bpmn`, pytest).
+L'auteur le fait ici une seule fois. Chaque compétence contient la méthode ; l'application la transforme en formulaire guidé : quelques questions courtes, vos documents, et Claude produit le livrable et les fichiers importables (CSV Jira, Xray, SQL, `.bpmn`, pytest).
 
 ---
 
-## Pourquoi j'ai construit ce projet
+## Pourquoi ce projet existe
 
-**Une vraie conversation.** Un recruteur pour un poste d'« AI builder » m'a dit quelque chose qui a changé ma façon de voir mon métier. Avec l'IA, la livraison n'est plus le problème : l'IA sait construire. Ce qui compte, c'est tout ce qui se passe avant et autour :
+**Une vraie conversation.** Un recruteur pour un poste d'« AI builder » a dit à l'auteur quelque chose qui a changé sa façon de voir son métier. Avec l'IA, la livraison n'est plus le problème : l'IA sait construire. Ce qui compte, c'est tout ce qui se passe avant et autour :
 
 - décider quoi construire
 - prendre les décisions
 - comprendre le marché
 - raconter le produit, comme un product marketing manager
 
-**C'est le travail que j'ai fait toute ma carrière.** J'ai été cofondateur dans la vente de solutions cloud, j'ai occupé plusieurs rôles d'entrepreneur et j'ai coaché des fondateurs de startups. Aujourd'hui, je suis Business Analyst et Product Owner en monétique. Ce sont ces compétences que j'apporte au métier de product manager IA.
+**C'est le travail que l'auteur a toujours fait.** L'auteur a cofondé une startup, a occupé plusieurs rôles d'entrepreneur et a coaché des fondateurs de startups. Aujourd'hui, il est Business Analyst et Product Owner en monétique, et vise le métier de product manager IA. Ce sont ces compétences qu'il y apporte.
 
-**Ma matière première :** mon travail réel en monétique. La boucle est toujours la même : atelier, spécification, test d'API, planification, recette, analyse d'impact. Et elle est faite trois fois : on la fait dans un outil, on la documente, puis on l'automatise.
+**La matière première de l'auteur :** son travail réel en monétique. La boucle est toujours la même : atelier, spécification, test d'API, planification, recette, analyse d'impact. Et elle est faite trois fois : on la fait dans un outil, on la documente, puis on l'automatise.
 
-**Ma démarche, en product manager.** Dans mes projets IA, la découverte part de situations réelles, pas de l'outil.
+**La démarche de l'auteur, en product manager.** Dans ses projets IA, la découverte part de situations réelles, pas de l'outil.
 
 1. **Découverte :** la liste des livrables qu'un BA, un PO et un PM produisent chaque semaine en monétique, et ce dont chacun a besoin en entrée.
 2. **Définition du « terminé » :**
    - 3 ou 4 entrées par outil, et un résultat en 60 secondes environ
    - chaque outil fonctionne sans IA
    - Claude rédige, critique et explique en plus
-3. **Construction avec l'IA :** Claude Code construit les outils. Je décide à quoi sert chacun et ce qu'est un bon résultat.
+3. **Construction avec l'IA :** Claude Code construit les outils. L'auteur décide à quoi sert chacun et ce qu'est un bon résultat.
 4. **Test en usage réel :**
    - la V1 décrivait les compétences
    - la V2 les a rendues opérationnelles
@@ -121,7 +121,7 @@ python3 app/server/server.py      # puis ouvrir http://localhost:4317
 
 Les six compétences de delivery viennent d'une [analyse de 740 missions freelance BA / PO en Île-de-France](market/README.md).
 
-## Autres projets de mon portfolio IA
+## Autres projets du portfolio IA de l'auteur
 
 | Projet | Description |
 |---|---|

@@ -10,27 +10,27 @@
 
 ![API tester](screenshots/v2/final/api-tester-en-light.png)
 
-## Why I built this
+## Why this project exists
 
-**A real conversation.** A recruiter hiring for an AI builder role told me something that changed how I see my job. With AI, delivery is no longer the problem: AI can build. What matters now is everything before and around the build:
+**A real conversation.** A recruiter hiring for an AI builder role told the author something that changed how the author sees the job. With AI, delivery is no longer the problem: AI can build. What matters now is everything before and around the build:
 
 - deciding what to build
 - making the decisions
 - understanding the market
 - telling the product's story, like a product marketing manager
 
-**That is the work I have done all my career.** I was a co-founder in cloud sales, held several entrepreneurship roles, and coached startup founders. Today I work as a Business Analyst and Product Owner in card payments. These are the skills I bring to AI product management.
+**That is the work the author has done all along.** The author co-founded a startup, held several entrepreneurship roles, and coached startup founders. Today the author works as a Business Analyst and Product Owner in card payments, aiming at AI product management. These are the skills the author brings to it.
 
-**What I had to work with:** my real day-to-day work in card payments. The loop is always the same: workshop, spec, API test, planning, UAT, impact analysis. And it gets done three times: you do it in a tool, you document it, then you automate it.
+**What the author had to work with:** the author's real day-to-day work in card payments. The loop is always the same: workshop, spec, API test, planning, UAT, impact analysis. And it gets done three times: you do it in a tool, you document it, then you automate it.
 
-**How I approached it, as a product manager.** In my AI projects, discovery starts from real-life inputs, not from the tool.
+**How the author approached it, as a product manager.** In the author's AI projects, discovery starts from real-life inputs, not from the tool.
 
-1. **Discovery:** I listed the deliverables a BA, a PO and a PM produce every week in payments, and what each one needs as input.
+1. **Discovery:** the author listed the deliverables a BA, a PO and a PM produce every week in payments, and what each one needs as input.
 2. **Definition of done:**
    - each tool takes 3 or 4 inputs and gives a result in about 60 seconds
    - each tool works without AI
    - Claude drafts, critiques and explains on top
-3. **Build with AI:** Claude Code builds the tools. I decide what each one is for and what a good result looks like.
+3. **Build with AI:** Claude Code builds the tools. The author decides what each one is for and what a good result looks like.
 4. **Test with real use:**
    - V1 described the skills
    - V2 made them work
@@ -102,7 +102,7 @@ python3 app/server/server.py      # then open http://localhost:4317 (no installs
 
 ---
 
-I work in card payment networks. The work sits between **issuers** (émetteurs), **acquirers** (acquéreurs) and the network: card **authorisation**, **PAN declaration** (blocking a lost or stolen card, declaring fraud), **chargebacks** (impayés), interchange, clearing and settlement, and the APIs between them.
+The author works in card payment networks. The work sits between **issuers** (émetteurs), **acquirers** (acquéreurs) and the network: card **authorisation**, **PAN declaration** (blocking a lost or stolen card, declaring fraud), **chargebacks** (impayés), interchange, clearing and settlement, and the APIs between them.
 
 The work is always the same loop: run a workshop, write the spec, test the API, plan the release, run the UAT, measure the impact of the next rule change. Each time it happens three times: **do it** in a tool, **document** it, then **automate** it for next time.
 
@@ -219,7 +219,7 @@ examples/   conversational AI case study
 market/     freelance market analysis and method
 ```
 
-## More from my AI portfolio
+## More from the author's AI portfolio
 
 | Project | What it is |
 |---|---|
