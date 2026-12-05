@@ -1,8 +1,8 @@
 # Skills Portal · Compétences IA pour la monétique et les API
 
-> **V3 · Skills Portal.** Chaque outil affiche ses arguments de démo (*Remplace …*, ce qu'il fait, comment il marche), la démo est guidée (vous lancez l'exécution) et les 20 outils ont été testés et corrigés. **V2 · des outils qui travaillent.** Vingt outils pour BA / PO en monétique : testeur d'API (4 champs, contrôles sans code, export curl / Postman / pytest), SQL sur une base carte, BPMN modifiable, WSJF, recette avec go / no-go, **simulateur de tokenisation** (carte → jeton Apple Pay) et **cycle de vie du paiement et impayés**. [Démo en ligne](https://mohoss1985-tech.github.io/AI-skills/?lang=fr) · [V1 figée](https://mohoss1985-tech.github.io/AI-skills/v1/) · [Journal des versions](CHANGELOG.md)
+> **V3 · Skills Portal.** Chaque outil affiche ses arguments de démo (*Remplace …*, ce qu'il fait, comment il marche), la démo est guidée (vous lancez l'exécution) et les 20 outils ont été testés et corrigés. **V2 · des outils qui travaillent.** Vingt outils pour BA, PO et PM en monétique : testeur d'API (4 champs, contrôles sans code, export curl / Postman / pytest), SQL sur une base carte, BPMN modifiable, WSJF, recette avec go / no-go, **simulateur de tokenisation** (carte → jeton Apple Pay) et **cycle de vie du paiement et impayés**. [Démo en ligne](https://mohoss1985-tech.github.io/AI-skills/?lang=fr) · [V1 figée](https://mohoss1985-tech.github.io/AI-skills/v1/) · [Journal des versions](CHANGELOG.md)
 
-**Vingt compétences IA qui font le travail d'un Business Analyst / Product Owner en monétique, dans une application locale où chaque livrable part de quelques questions précises et de vos propres documents. Les exemples en français suivent les règles CB (Cartes Bancaires) ; les exemples en anglais suivent les règles Visa.**
+**Vingt compétences IA qui font le travail d'un Business Analyst, Product Owner ou Product Manager en monétique, dans une application locale où chaque livrable part de quelques questions précises et de vos propres documents. Les exemples en français suivent les règles CB (Cartes Bancaires) ; les exemples en anglais suivent les règles Visa.**
 
 [![Ouvrir la démo en ligne](https://img.shields.io/badge/%E2%96%B6%20Ouvrir%20la%20d%C3%A9mo%20en%20ligne-5e6ad2?style=for-the-badge)](https://mohoss1985-tech.github.io/AI-skills/)
 
@@ -17,6 +17,34 @@ Le travail suit toujours la même boucle : atelier, spécification, test d'API, 
 Ce dépôt le fait une seule fois. Chaque compétence contient la méthode ; l'application la transforme en formulaire guidé : quelques questions courtes, vos documents, et Claude produit le livrable et les fichiers importables (CSV Jira, Xray, SQL, `.bpmn`, pytest).
 
 ---
+
+## Pourquoi j'ai construit ce projet
+
+**Une vraie conversation.** Un recruteur pour un poste d'« AI builder » m'a dit quelque chose qui a changé ma façon de voir mon métier. Avec l'IA, la livraison n'est plus le problème : l'IA sait construire. Ce qui compte, c'est tout ce qui se passe avant et autour :
+
+- décider quoi construire
+- prendre les décisions
+- comprendre le marché
+- raconter le produit, comme un product marketing manager
+
+**C'est le travail que j'ai fait toute ma carrière.** J'ai été cofondateur dans la vente de solutions cloud, j'ai occupé plusieurs rôles d'entrepreneur et j'ai coaché des fondateurs de startups. Aujourd'hui, je suis Business Analyst et Product Owner en monétique. Ce sont ces compétences que j'apporte au métier de product manager IA.
+
+**Ma matière première :** mon travail réel en monétique. La boucle est toujours la même : atelier, spécification, test d'API, planification, recette, analyse d'impact. Et elle est faite trois fois : on la fait dans un outil, on la documente, puis on l'automatise.
+
+**Ma démarche, en product manager.** Dans mes projets IA, la découverte part de situations réelles, pas de l'outil.
+
+1. **Découverte :** la liste des livrables qu'un BA, un PO et un PM produisent chaque semaine en monétique, et ce dont chacun a besoin en entrée.
+2. **Définition du « terminé » :**
+   - 3 ou 4 entrées par outil, et un résultat en 60 secondes environ
+   - chaque outil fonctionne sans IA
+   - Claude rédige, critique et explique en plus
+3. **Construction avec l'IA :** Claude Code construit les outils. Je décide à quoi sert chacun et ce qu'est un bon résultat.
+4. **Test en usage réel :**
+   - la V1 décrivait les compétences
+   - la V2 les a rendues opérationnelles
+   - la V3 a testé et corrigé les 20 outils, avec des démos guidées
+
+**Le résultat :** un portfolio qui montre le côté produit du travail avec l'IA : quoi construire, pour qui et pourquoi, pas seulement que c'est faisable.
 
 ## Utiliser pour de vrai
 

@@ -1,6 +1,6 @@
-# Skills Portal · working tools for payments BAs & POs
+# Skills Portal · working tools for payments BAs, POs & PMs
 
-**Twenty tools that do the job of a Business Analyst / Product Owner in card payments: test an API, run SQL, draw a BPMN, plan a PI, run a UAT, tokenise a card, follow a chargeback. Each one needs 3–4 inputs and about 60 seconds, works without AI, and Claude drafts, critiques and explains on top. English samples follow Visa rules (Harbor Bank); French samples follow CB rules (Banque Lumière).**
+**Twenty tools that do the job of a Business Analyst, Product Owner or Product Manager in card payments: test an API, run SQL, draw a BPMN, plan a PI, run a UAT, tokenise a card, follow a chargeback. Each one needs 3–4 inputs and about 60 seconds, works without AI, and Claude drafts, critiques and explains on top. English samples follow Visa rules (Harbor Bank); French samples follow CB rules (Banque Lumière).**
 
 [![Open the live demo](https://img.shields.io/badge/%E2%96%B6%20Open%20the%20live%20demo-2563eb?style=for-the-badge)](https://mohoss1985-tech.github.io/AI-skills/)
 [![V2](https://img.shields.io/badge/V2%20(frozen)-gray?style=for-the-badge)](https://mohoss1985-tech.github.io/AI-skills/v2/)
@@ -9,6 +9,34 @@
 🇫🇷 [Version française](README.fr.md) · 📖 [User manual](MANUAL.md) · [Changelog](CHANGELOG.md)
 
 ![API tester](screenshots/v2/final/api-tester-en-light.png)
+
+## Why I built this
+
+**A real conversation.** A recruiter hiring for an AI builder role told me something that changed how I see my job. With AI, delivery is no longer the problem: AI can build. What matters now is everything before and around the build:
+
+- deciding what to build
+- making the decisions
+- understanding the market
+- telling the product's story, like a product marketing manager
+
+**That is the work I have done all my career.** I was a co-founder in cloud sales, held several entrepreneurship roles, and coached startup founders. Today I work as a Business Analyst and Product Owner in card payments. These are the skills I bring to AI product management.
+
+**What I had to work with:** my real day-to-day work in card payments. The loop is always the same: workshop, spec, API test, planning, UAT, impact analysis. And it gets done three times: you do it in a tool, you document it, then you automate it.
+
+**How I approached it, as a product manager.** In my AI projects, discovery starts from real-life inputs, not from the tool.
+
+1. **Discovery:** I listed the deliverables a BA, a PO and a PM produce every week in payments, and what each one needs as input.
+2. **Definition of done:**
+   - each tool takes 3 or 4 inputs and gives a result in about 60 seconds
+   - each tool works without AI
+   - Claude drafts, critiques and explains on top
+3. **Build with AI:** Claude Code builds the tools. I decide what each one is for and what a good result looks like.
+4. **Test with real use:**
+   - V1 described the skills
+   - V2 made them work
+   - V3 tested and fixed all 20 tools, with guided demos
+
+**The result:** a portfolio that shows the product side of AI work: what to build, for whom and why, not only that it can be built.
 
 ## Try it in 60 seconds
 
