@@ -27,7 +27,7 @@ L'auteur le fait ici une seule fois. Chaque compétence contient la méthode ; l
 - comprendre le marché
 - raconter le produit, comme un product marketing manager
 
-**C'est le travail que l'auteur a toujours fait.** L'auteur a cofondé une startup, a occupé plusieurs rôles d'entrepreneur et a coaché des fondateurs de startups. Aujourd'hui, il est Business Analyst et Product Owner en monétique, et vise le métier de product manager IA. Ce sont ces compétences qu'il y apporte.
+**C'est le travail que l'auteur a toujours fait.** L'auteur a cofondé une startup de marketplace et de fintech, dont il a été Product Manager / Owner pendant quatre ans, a occupé plusieurs rôles d'entrepreneur et a coaché des fondateurs de startups. Aujourd'hui, il est Business Analyst et Product Owner en monétique, et vise le métier de product manager IA. Ce sont ces compétences qu'il y apporte.
 
 **La matière première de l'auteur :** son travail réel en monétique. La boucle est toujours la même : atelier, spécification, test d'API, planification, recette, analyse d'impact. Et elle est faite trois fois : on la fait dans un outil, on la documente, puis on l'automatise.
 

@@ -19,7 +19,7 @@
 - understanding the market
 - telling the product's story, like a product marketing manager
 
-**That is the work the author has done all along.** The author co-founded a startup, held several entrepreneurship roles, and coached startup founders. Today the author works as a Business Analyst and Product Owner in card payments, aiming at AI product management. These are the skills the author brings to it.
+**That is the work the author has done all along.** The author co-founded a marketplace and fintech startup and ran its product as Product Manager / Owner for four years, held several entrepreneurship roles, and coached startup founders. Today the author works as a Business Analyst and Product Owner in card payments, aiming at AI product management. These are the skills the author brings to it.
 
 **What the author had to work with:** the author's real day-to-day work in card payments. The loop is always the same: workshop, spec, API test, planning, UAT, impact analysis. And it gets done three times: you do it in a tool, you document it, then you automate it.
 
